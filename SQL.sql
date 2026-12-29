@@ -29,3 +29,26 @@ ORDER BY total_spent DESC;
 -- Query 5: Calculate average product price
 SELECT AVG(price)
 FROM products;
+
+
+
+
+
+-- OUTPUT :
+
+-- Query 1:
+-- Sample book | 600
+-- Sample bag  | 1200
+
+-- Query 2:
+-- 2
+
+-- Query 3:
+-- 2000.0
+
+-- Query 4:
+-- Sample B | 1800
+-- Sample A | 900
+
+-- Query 5:
+-- 633.3333333333334
